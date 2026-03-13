@@ -1,1 +1,1 @@
-FLAG{surfkdcndd24_secure_2024}
+FLAG{surfkdcndd24_SOSE_secure_test}
